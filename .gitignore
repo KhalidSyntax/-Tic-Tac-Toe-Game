@@ -1,0 +1,122 @@
+# ========================================
+
+# .NET Framework / Windows Forms .gitignore
+
+# ========================================
+
+## Build results
+
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+*.log
+
+## User-specific files
+
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Visual Studio cache and settings
+
+.vs/
+.vscode/
+*.dbmdl
+*.jfm
+
+## Test results
+
+[Tt]est[Rr]esult*/
+*.VisualState.xml
+*.testsettings
+*.vsmdi
+*.coverage
+*.coveragexml
+
+## Windows image cache
+
+Thumbs.db
+ehthumbs.db
+
+## Installer files
+
+*.cab
+*.msi
+*.msm
+*.msp
+
+## Package files
+
+*.nupkg
+*.snupkg
+
+## Backup & report files
+
+*.bak
+*.Backup
+*.tmp
+*.temp
+*.old
+
+## Publish folders
+
+PublishProfiles/
+*.Publish.xml
+
+## Auto-generated files
+
+*.designer.cs
+*_i.c
+*_p.c
+*_h.h
+*.ilk
+*.meta
+*.obj
+*.pdb
+*.idb
+*.aps
+*.ncb
+*.res
+*.tlh
+*.tli
+
+## NuGet packages
+
+*.nupkg
+*.snupkg
+packages/
+
+# Uncomment if you have local nuget packages folder
+
+# !packages/build/
+
+# !packages/repositories.config
+
+## ReSharper files
+
+_ReSharper*/
+*.DotSettings.user
+
+## JetBrains Rider
+
+.idea/
+
+## SQL Server files
+
+*.mdf
+*.ldf
+
+## Others
+
+*.cache
+*.db
+*.opendb
+*.bak
+*.swp
+
+# End of .gitignore
+
+# ========================================
